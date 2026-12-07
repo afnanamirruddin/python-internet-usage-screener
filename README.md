@@ -1,7 +1,7 @@
 # Internet usage screener
 
-[![tests](https://github.com/afnanamirruddin/python-internet-usage-screener/actions/workflows/tests.yml/badge.svg)](https://github.com/afnanamirruddin/python-internet-usage-screener/actions/workflows/tests.yml)
-[![Open internet_usage_screener.ipynb in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/afnanamirruddin/python-internet-usage-screener/blob/main/internet_usage_screener.ipynb)
+[![tests](https://github.com/byafnan/python-internet-usage-screener/actions/workflows/tests.yml/badge.svg)](https://github.com/byafnan/python-internet-usage-screener/actions/workflows/tests.yml)
+[![Open internet_usage_screener.ipynb in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byafnan/python-internet-usage-screener/blob/main/internet_usage_screener.ipynb)
 
 A selection exercise built around a short screening quiz. The user enters their daily minutes online. Below two hours the program says to keep it up; at two hours or more it asks five yes/no questions and gives one of two verdicts depending on how many answers are yes.
 
